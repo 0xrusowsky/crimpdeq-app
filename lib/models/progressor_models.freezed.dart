@@ -12,520 +12,6 @@ part of 'progressor_models.dart';
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
-mixin _$WeightMeasurement {
-
- double get weight; int get timestampUs; DateTime get receivedAt;
-/// Create a copy of WeightMeasurement
-/// with the given fields replaced by the non-null parameter values.
-@JsonKey(includeFromJson: false, includeToJson: false)
-@pragma('vm:prefer-inline')
-$WeightMeasurementCopyWith<WeightMeasurement> get copyWith => _$WeightMeasurementCopyWithImpl<WeightMeasurement>(this as WeightMeasurement, _$identity);
-
-
-
-@override
-bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WeightMeasurement&&(identical(other.weight, weight) || other.weight == weight)&&(identical(other.timestampUs, timestampUs) || other.timestampUs == timestampUs)&&(identical(other.receivedAt, receivedAt) || other.receivedAt == receivedAt));
-}
-
-
-@override
-int get hashCode => Object.hash(runtimeType,weight,timestampUs,receivedAt);
-
-@override
-String toString() {
-  return 'WeightMeasurement(weight: $weight, timestampUs: $timestampUs, receivedAt: $receivedAt)';
-}
-
-
-}
-
-/// @nodoc
-abstract mixin class $WeightMeasurementCopyWith<$Res>  {
-  factory $WeightMeasurementCopyWith(WeightMeasurement value, $Res Function(WeightMeasurement) _then) = _$WeightMeasurementCopyWithImpl;
-@useResult
-$Res call({
- double weight, int timestampUs, DateTime receivedAt
-});
-
-
-
-
-}
-/// @nodoc
-class _$WeightMeasurementCopyWithImpl<$Res>
-    implements $WeightMeasurementCopyWith<$Res> {
-  _$WeightMeasurementCopyWithImpl(this._self, this._then);
-
-  final WeightMeasurement _self;
-  final $Res Function(WeightMeasurement) _then;
-
-/// Create a copy of WeightMeasurement
-/// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? weight = null,Object? timestampUs = null,Object? receivedAt = null,}) {
-  return _then(_self.copyWith(
-weight: null == weight ? _self.weight : weight // ignore: cast_nullable_to_non_nullable
-as double,timestampUs: null == timestampUs ? _self.timestampUs : timestampUs // ignore: cast_nullable_to_non_nullable
-as int,receivedAt: null == receivedAt ? _self.receivedAt : receivedAt // ignore: cast_nullable_to_non_nullable
-as DateTime,
-  ));
-}
-
-}
-
-
-/// Adds pattern-matching-related methods to [WeightMeasurement].
-extension WeightMeasurementPatterns on WeightMeasurement {
-/// A variant of `map` that fallback to returning `orElse`.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case _:
-///     return orElse();
-/// }
-/// ```
-
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _WeightMeasurement value)?  $default,{required TResult orElse(),}){
-final _that = this;
-switch (_that) {
-case _WeightMeasurement() when $default != null:
-return $default(_that);case _:
-  return orElse();
-
-}
-}
-/// A `switch`-like method, using callbacks.
-///
-/// Callbacks receives the raw object, upcasted.
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case final Subclass2 value:
-///     return ...;
-/// }
-/// ```
-
-@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _WeightMeasurement value)  $default,){
-final _that = this;
-switch (_that) {
-case _WeightMeasurement():
-return $default(_that);}
-}
-/// A variant of `map` that fallback to returning `null`.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case _:
-///     return null;
-/// }
-/// ```
-
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _WeightMeasurement value)?  $default,){
-final _that = this;
-switch (_that) {
-case _WeightMeasurement() when $default != null:
-return $default(_that);case _:
-  return null;
-
-}
-}
-/// A variant of `when` that fallback to an `orElse` callback.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case _:
-///     return orElse();
-/// }
-/// ```
-
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( double weight,  int timestampUs,  DateTime receivedAt)?  $default,{required TResult orElse(),}) {final _that = this;
-switch (_that) {
-case _WeightMeasurement() when $default != null:
-return $default(_that.weight,_that.timestampUs,_that.receivedAt);case _:
-  return orElse();
-
-}
-}
-/// A `switch`-like method, using callbacks.
-///
-/// As opposed to `map`, this offers destructuring.
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case Subclass2(:final field2):
-///     return ...;
-/// }
-/// ```
-
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( double weight,  int timestampUs,  DateTime receivedAt)  $default,) {final _that = this;
-switch (_that) {
-case _WeightMeasurement():
-return $default(_that.weight,_that.timestampUs,_that.receivedAt);}
-}
-/// A variant of `when` that fallback to returning `null`
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case _:
-///     return null;
-/// }
-/// ```
-
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( double weight,  int timestampUs,  DateTime receivedAt)?  $default,) {final _that = this;
-switch (_that) {
-case _WeightMeasurement() when $default != null:
-return $default(_that.weight,_that.timestampUs,_that.receivedAt);case _:
-  return null;
-
-}
-}
-
-}
-
-/// @nodoc
-
-
-class _WeightMeasurement extends WeightMeasurement {
-  const _WeightMeasurement({required this.weight, required this.timestampUs, required this.receivedAt}): super._();
-  
-
-@override final  double weight;
-@override final  int timestampUs;
-@override final  DateTime receivedAt;
-
-/// Create a copy of WeightMeasurement
-/// with the given fields replaced by the non-null parameter values.
-@override @JsonKey(includeFromJson: false, includeToJson: false)
-@pragma('vm:prefer-inline')
-_$WeightMeasurementCopyWith<_WeightMeasurement> get copyWith => __$WeightMeasurementCopyWithImpl<_WeightMeasurement>(this, _$identity);
-
-
-
-@override
-bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WeightMeasurement&&(identical(other.weight, weight) || other.weight == weight)&&(identical(other.timestampUs, timestampUs) || other.timestampUs == timestampUs)&&(identical(other.receivedAt, receivedAt) || other.receivedAt == receivedAt));
-}
-
-
-@override
-int get hashCode => Object.hash(runtimeType,weight,timestampUs,receivedAt);
-
-@override
-String toString() {
-  return 'WeightMeasurement(weight: $weight, timestampUs: $timestampUs, receivedAt: $receivedAt)';
-}
-
-
-}
-
-/// @nodoc
-abstract mixin class _$WeightMeasurementCopyWith<$Res> implements $WeightMeasurementCopyWith<$Res> {
-  factory _$WeightMeasurementCopyWith(_WeightMeasurement value, $Res Function(_WeightMeasurement) _then) = __$WeightMeasurementCopyWithImpl;
-@override @useResult
-$Res call({
- double weight, int timestampUs, DateTime receivedAt
-});
-
-
-
-
-}
-/// @nodoc
-class __$WeightMeasurementCopyWithImpl<$Res>
-    implements _$WeightMeasurementCopyWith<$Res> {
-  __$WeightMeasurementCopyWithImpl(this._self, this._then);
-
-  final _WeightMeasurement _self;
-  final $Res Function(_WeightMeasurement) _then;
-
-/// Create a copy of WeightMeasurement
-/// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? weight = null,Object? timestampUs = null,Object? receivedAt = null,}) {
-  return _then(_WeightMeasurement(
-weight: null == weight ? _self.weight : weight // ignore: cast_nullable_to_non_nullable
-as double,timestampUs: null == timestampUs ? _self.timestampUs : timestampUs // ignore: cast_nullable_to_non_nullable
-as int,receivedAt: null == receivedAt ? _self.receivedAt : receivedAt // ignore: cast_nullable_to_non_nullable
-as DateTime,
-  ));
-}
-
-
-}
-
-/// @nodoc
-mixin _$DeviceInfo {
-
- String get firmwareVersion; String get batteryVoltage; double get tareValue;
-/// Create a copy of DeviceInfo
-/// with the given fields replaced by the non-null parameter values.
-@JsonKey(includeFromJson: false, includeToJson: false)
-@pragma('vm:prefer-inline')
-$DeviceInfoCopyWith<DeviceInfo> get copyWith => _$DeviceInfoCopyWithImpl<DeviceInfo>(this as DeviceInfo, _$identity);
-
-
-
-@override
-bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeviceInfo&&(identical(other.firmwareVersion, firmwareVersion) || other.firmwareVersion == firmwareVersion)&&(identical(other.batteryVoltage, batteryVoltage) || other.batteryVoltage == batteryVoltage)&&(identical(other.tareValue, tareValue) || other.tareValue == tareValue));
-}
-
-
-@override
-int get hashCode => Object.hash(runtimeType,firmwareVersion,batteryVoltage,tareValue);
-
-@override
-String toString() {
-  return 'DeviceInfo(firmwareVersion: $firmwareVersion, batteryVoltage: $batteryVoltage, tareValue: $tareValue)';
-}
-
-
-}
-
-/// @nodoc
-abstract mixin class $DeviceInfoCopyWith<$Res>  {
-  factory $DeviceInfoCopyWith(DeviceInfo value, $Res Function(DeviceInfo) _then) = _$DeviceInfoCopyWithImpl;
-@useResult
-$Res call({
- String firmwareVersion, String batteryVoltage, double tareValue
-});
-
-
-
-
-}
-/// @nodoc
-class _$DeviceInfoCopyWithImpl<$Res>
-    implements $DeviceInfoCopyWith<$Res> {
-  _$DeviceInfoCopyWithImpl(this._self, this._then);
-
-  final DeviceInfo _self;
-  final $Res Function(DeviceInfo) _then;
-
-/// Create a copy of DeviceInfo
-/// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? firmwareVersion = null,Object? batteryVoltage = null,Object? tareValue = null,}) {
-  return _then(_self.copyWith(
-firmwareVersion: null == firmwareVersion ? _self.firmwareVersion : firmwareVersion // ignore: cast_nullable_to_non_nullable
-as String,batteryVoltage: null == batteryVoltage ? _self.batteryVoltage : batteryVoltage // ignore: cast_nullable_to_non_nullable
-as String,tareValue: null == tareValue ? _self.tareValue : tareValue // ignore: cast_nullable_to_non_nullable
-as double,
-  ));
-}
-
-}
-
-
-/// Adds pattern-matching-related methods to [DeviceInfo].
-extension DeviceInfoPatterns on DeviceInfo {
-/// A variant of `map` that fallback to returning `orElse`.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case _:
-///     return orElse();
-/// }
-/// ```
-
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _DeviceInfo value)?  $default,{required TResult orElse(),}){
-final _that = this;
-switch (_that) {
-case _DeviceInfo() when $default != null:
-return $default(_that);case _:
-  return orElse();
-
-}
-}
-/// A `switch`-like method, using callbacks.
-///
-/// Callbacks receives the raw object, upcasted.
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case final Subclass2 value:
-///     return ...;
-/// }
-/// ```
-
-@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _DeviceInfo value)  $default,){
-final _that = this;
-switch (_that) {
-case _DeviceInfo():
-return $default(_that);}
-}
-/// A variant of `map` that fallback to returning `null`.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case _:
-///     return null;
-/// }
-/// ```
-
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _DeviceInfo value)?  $default,){
-final _that = this;
-switch (_that) {
-case _DeviceInfo() when $default != null:
-return $default(_that);case _:
-  return null;
-
-}
-}
-/// A variant of `when` that fallback to an `orElse` callback.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case _:
-///     return orElse();
-/// }
-/// ```
-
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String firmwareVersion,  String batteryVoltage,  double tareValue)?  $default,{required TResult orElse(),}) {final _that = this;
-switch (_that) {
-case _DeviceInfo() when $default != null:
-return $default(_that.firmwareVersion,_that.batteryVoltage,_that.tareValue);case _:
-  return orElse();
-
-}
-}
-/// A `switch`-like method, using callbacks.
-///
-/// As opposed to `map`, this offers destructuring.
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case Subclass2(:final field2):
-///     return ...;
-/// }
-/// ```
-
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String firmwareVersion,  String batteryVoltage,  double tareValue)  $default,) {final _that = this;
-switch (_that) {
-case _DeviceInfo():
-return $default(_that.firmwareVersion,_that.batteryVoltage,_that.tareValue);}
-}
-/// A variant of `when` that fallback to returning `null`
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case _:
-///     return null;
-/// }
-/// ```
-
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String firmwareVersion,  String batteryVoltage,  double tareValue)?  $default,) {final _that = this;
-switch (_that) {
-case _DeviceInfo() when $default != null:
-return $default(_that.firmwareVersion,_that.batteryVoltage,_that.tareValue);case _:
-  return null;
-
-}
-}
-
-}
-
-/// @nodoc
-
-
-class _DeviceInfo implements DeviceInfo {
-  const _DeviceInfo({this.firmwareVersion = '', this.batteryVoltage = '', this.tareValue = 0.0});
-  
-
-@override@JsonKey() final  String firmwareVersion;
-@override@JsonKey() final  String batteryVoltage;
-@override@JsonKey() final  double tareValue;
-
-/// Create a copy of DeviceInfo
-/// with the given fields replaced by the non-null parameter values.
-@override @JsonKey(includeFromJson: false, includeToJson: false)
-@pragma('vm:prefer-inline')
-_$DeviceInfoCopyWith<_DeviceInfo> get copyWith => __$DeviceInfoCopyWithImpl<_DeviceInfo>(this, _$identity);
-
-
-
-@override
-bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DeviceInfo&&(identical(other.firmwareVersion, firmwareVersion) || other.firmwareVersion == firmwareVersion)&&(identical(other.batteryVoltage, batteryVoltage) || other.batteryVoltage == batteryVoltage)&&(identical(other.tareValue, tareValue) || other.tareValue == tareValue));
-}
-
-
-@override
-int get hashCode => Object.hash(runtimeType,firmwareVersion,batteryVoltage,tareValue);
-
-@override
-String toString() {
-  return 'DeviceInfo(firmwareVersion: $firmwareVersion, batteryVoltage: $batteryVoltage, tareValue: $tareValue)';
-}
-
-
-}
-
-/// @nodoc
-abstract mixin class _$DeviceInfoCopyWith<$Res> implements $DeviceInfoCopyWith<$Res> {
-  factory _$DeviceInfoCopyWith(_DeviceInfo value, $Res Function(_DeviceInfo) _then) = __$DeviceInfoCopyWithImpl;
-@override @useResult
-$Res call({
- String firmwareVersion, String batteryVoltage, double tareValue
-});
-
-
-
-
-}
-/// @nodoc
-class __$DeviceInfoCopyWithImpl<$Res>
-    implements _$DeviceInfoCopyWith<$Res> {
-  __$DeviceInfoCopyWithImpl(this._self, this._then);
-
-  final _DeviceInfo _self;
-  final $Res Function(_DeviceInfo) _then;
-
-/// Create a copy of DeviceInfo
-/// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? firmwareVersion = null,Object? batteryVoltage = null,Object? tareValue = null,}) {
-  return _then(_DeviceInfo(
-firmwareVersion: null == firmwareVersion ? _self.firmwareVersion : firmwareVersion // ignore: cast_nullable_to_non_nullable
-as String,batteryVoltage: null == batteryVoltage ? _self.batteryVoltage : batteryVoltage // ignore: cast_nullable_to_non_nullable
-as String,tareValue: null == tareValue ? _self.tareValue : tareValue // ignore: cast_nullable_to_non_nullable
-as double,
-  ));
-}
-
-
-}
-
-/// @nodoc
 mixin _$PerformanceMetrics {
 
  double get currentHz; double get currentNotifyIntervalMs; int get dataPacketCount; int get duplicatePacketCount; int get samplesPerPacket; List<double> get notifyIntervalHistory;
@@ -1079,269 +565,9 @@ as List<WeightMeasurement>,
 }
 
 /// @nodoc
-mixin _$DiscoveredDevice {
-
- String get id; String get name; int get rssi; BluetoothDevice get device;
-/// Create a copy of DiscoveredDevice
-/// with the given fields replaced by the non-null parameter values.
-@JsonKey(includeFromJson: false, includeToJson: false)
-@pragma('vm:prefer-inline')
-$DiscoveredDeviceCopyWith<DiscoveredDevice> get copyWith => _$DiscoveredDeviceCopyWithImpl<DiscoveredDevice>(this as DiscoveredDevice, _$identity);
-
-
-
-@override
-bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DiscoveredDevice&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.rssi, rssi) || other.rssi == rssi)&&(identical(other.device, device) || other.device == device));
-}
-
-
-@override
-int get hashCode => Object.hash(runtimeType,id,name,rssi,device);
-
-@override
-String toString() {
-  return 'DiscoveredDevice(id: $id, name: $name, rssi: $rssi, device: $device)';
-}
-
-
-}
-
-/// @nodoc
-abstract mixin class $DiscoveredDeviceCopyWith<$Res>  {
-  factory $DiscoveredDeviceCopyWith(DiscoveredDevice value, $Res Function(DiscoveredDevice) _then) = _$DiscoveredDeviceCopyWithImpl;
-@useResult
-$Res call({
- String id, String name, int rssi, BluetoothDevice device
-});
-
-
-
-
-}
-/// @nodoc
-class _$DiscoveredDeviceCopyWithImpl<$Res>
-    implements $DiscoveredDeviceCopyWith<$Res> {
-  _$DiscoveredDeviceCopyWithImpl(this._self, this._then);
-
-  final DiscoveredDevice _self;
-  final $Res Function(DiscoveredDevice) _then;
-
-/// Create a copy of DiscoveredDevice
-/// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? rssi = null,Object? device = null,}) {
-  return _then(_self.copyWith(
-id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
-as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
-as String,rssi: null == rssi ? _self.rssi : rssi // ignore: cast_nullable_to_non_nullable
-as int,device: null == device ? _self.device : device // ignore: cast_nullable_to_non_nullable
-as BluetoothDevice,
-  ));
-}
-
-}
-
-
-/// Adds pattern-matching-related methods to [DiscoveredDevice].
-extension DiscoveredDevicePatterns on DiscoveredDevice {
-/// A variant of `map` that fallback to returning `orElse`.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case _:
-///     return orElse();
-/// }
-/// ```
-
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _DiscoveredDevice value)?  $default,{required TResult orElse(),}){
-final _that = this;
-switch (_that) {
-case _DiscoveredDevice() when $default != null:
-return $default(_that);case _:
-  return orElse();
-
-}
-}
-/// A `switch`-like method, using callbacks.
-///
-/// Callbacks receives the raw object, upcasted.
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case final Subclass2 value:
-///     return ...;
-/// }
-/// ```
-
-@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _DiscoveredDevice value)  $default,){
-final _that = this;
-switch (_that) {
-case _DiscoveredDevice():
-return $default(_that);}
-}
-/// A variant of `map` that fallback to returning `null`.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case _:
-///     return null;
-/// }
-/// ```
-
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _DiscoveredDevice value)?  $default,){
-final _that = this;
-switch (_that) {
-case _DiscoveredDevice() when $default != null:
-return $default(_that);case _:
-  return null;
-
-}
-}
-/// A variant of `when` that fallback to an `orElse` callback.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case _:
-///     return orElse();
-/// }
-/// ```
-
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String name,  int rssi,  BluetoothDevice device)?  $default,{required TResult orElse(),}) {final _that = this;
-switch (_that) {
-case _DiscoveredDevice() when $default != null:
-return $default(_that.id,_that.name,_that.rssi,_that.device);case _:
-  return orElse();
-
-}
-}
-/// A `switch`-like method, using callbacks.
-///
-/// As opposed to `map`, this offers destructuring.
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case Subclass2(:final field2):
-///     return ...;
-/// }
-/// ```
-
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String name,  int rssi,  BluetoothDevice device)  $default,) {final _that = this;
-switch (_that) {
-case _DiscoveredDevice():
-return $default(_that.id,_that.name,_that.rssi,_that.device);}
-}
-/// A variant of `when` that fallback to returning `null`
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case _:
-///     return null;
-/// }
-/// ```
-
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String name,  int rssi,  BluetoothDevice device)?  $default,) {final _that = this;
-switch (_that) {
-case _DiscoveredDevice() when $default != null:
-return $default(_that.id,_that.name,_that.rssi,_that.device);case _:
-  return null;
-
-}
-}
-
-}
-
-/// @nodoc
-
-
-class _DiscoveredDevice implements DiscoveredDevice {
-  const _DiscoveredDevice({required this.id, required this.name, required this.rssi, required this.device});
-  
-
-@override final  String id;
-@override final  String name;
-@override final  int rssi;
-@override final  BluetoothDevice device;
-
-/// Create a copy of DiscoveredDevice
-/// with the given fields replaced by the non-null parameter values.
-@override @JsonKey(includeFromJson: false, includeToJson: false)
-@pragma('vm:prefer-inline')
-_$DiscoveredDeviceCopyWith<_DiscoveredDevice> get copyWith => __$DiscoveredDeviceCopyWithImpl<_DiscoveredDevice>(this, _$identity);
-
-
-
-@override
-bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DiscoveredDevice&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.rssi, rssi) || other.rssi == rssi)&&(identical(other.device, device) || other.device == device));
-}
-
-
-@override
-int get hashCode => Object.hash(runtimeType,id,name,rssi,device);
-
-@override
-String toString() {
-  return 'DiscoveredDevice(id: $id, name: $name, rssi: $rssi, device: $device)';
-}
-
-
-}
-
-/// @nodoc
-abstract mixin class _$DiscoveredDeviceCopyWith<$Res> implements $DiscoveredDeviceCopyWith<$Res> {
-  factory _$DiscoveredDeviceCopyWith(_DiscoveredDevice value, $Res Function(_DiscoveredDevice) _then) = __$DiscoveredDeviceCopyWithImpl;
-@override @useResult
-$Res call({
- String id, String name, int rssi, BluetoothDevice device
-});
-
-
-
-
-}
-/// @nodoc
-class __$DiscoveredDeviceCopyWithImpl<$Res>
-    implements _$DiscoveredDeviceCopyWith<$Res> {
-  __$DiscoveredDeviceCopyWithImpl(this._self, this._then);
-
-  final _DiscoveredDevice _self;
-  final $Res Function(_DiscoveredDevice) _then;
-
-/// Create a copy of DiscoveredDevice
-/// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? name = null,Object? rssi = null,Object? device = null,}) {
-  return _then(_DiscoveredDevice(
-id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
-as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
-as String,rssi: null == rssi ? _self.rssi : rssi // ignore: cast_nullable_to_non_nullable
-as int,device: null == device ? _self.device : device // ignore: cast_nullable_to_non_nullable
-as BluetoothDevice,
-  ));
-}
-
-
-}
-
-/// @nodoc
 mixin _$ConnectionState {
 
- BluetoothDevice? get device; BluetoothCharacteristic? get notifyCharacteristic; BluetoothCharacteristic? get writeCharacteristic; String get status; bool get isScanning; bool get isConnecting; bool get bluetoothReady; List<DiscoveredDevice> get discoveredDevices;
+ BluetoothDevice? get device; BluetoothCharacteristic? get notifyCharacteristic; BluetoothCharacteristic? get writeCharacteristic; String get status; bool get isScanning; bool get isConnecting; bool get bluetoothReady; bool get isSimulator; DeviceType get deviceType;
 /// Create a copy of ConnectionState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -1352,16 +578,16 @@ $ConnectionStateCopyWith<ConnectionState> get copyWith => _$ConnectionStateCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConnectionState&&(identical(other.device, device) || other.device == device)&&(identical(other.notifyCharacteristic, notifyCharacteristic) || other.notifyCharacteristic == notifyCharacteristic)&&(identical(other.writeCharacteristic, writeCharacteristic) || other.writeCharacteristic == writeCharacteristic)&&(identical(other.status, status) || other.status == status)&&(identical(other.isScanning, isScanning) || other.isScanning == isScanning)&&(identical(other.isConnecting, isConnecting) || other.isConnecting == isConnecting)&&(identical(other.bluetoothReady, bluetoothReady) || other.bluetoothReady == bluetoothReady)&&const DeepCollectionEquality().equals(other.discoveredDevices, discoveredDevices));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConnectionState&&(identical(other.device, device) || other.device == device)&&(identical(other.notifyCharacteristic, notifyCharacteristic) || other.notifyCharacteristic == notifyCharacteristic)&&(identical(other.writeCharacteristic, writeCharacteristic) || other.writeCharacteristic == writeCharacteristic)&&(identical(other.status, status) || other.status == status)&&(identical(other.isScanning, isScanning) || other.isScanning == isScanning)&&(identical(other.isConnecting, isConnecting) || other.isConnecting == isConnecting)&&(identical(other.bluetoothReady, bluetoothReady) || other.bluetoothReady == bluetoothReady)&&(identical(other.isSimulator, isSimulator) || other.isSimulator == isSimulator)&&(identical(other.deviceType, deviceType) || other.deviceType == deviceType));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,device,notifyCharacteristic,writeCharacteristic,status,isScanning,isConnecting,bluetoothReady,const DeepCollectionEquality().hash(discoveredDevices));
+int get hashCode => Object.hash(runtimeType,device,notifyCharacteristic,writeCharacteristic,status,isScanning,isConnecting,bluetoothReady,isSimulator,deviceType);
 
 @override
 String toString() {
-  return 'ConnectionState(device: $device, notifyCharacteristic: $notifyCharacteristic, writeCharacteristic: $writeCharacteristic, status: $status, isScanning: $isScanning, isConnecting: $isConnecting, bluetoothReady: $bluetoothReady, discoveredDevices: $discoveredDevices)';
+  return 'ConnectionState(device: $device, notifyCharacteristic: $notifyCharacteristic, writeCharacteristic: $writeCharacteristic, status: $status, isScanning: $isScanning, isConnecting: $isConnecting, bluetoothReady: $bluetoothReady, isSimulator: $isSimulator, deviceType: $deviceType)';
 }
 
 
@@ -1372,7 +598,7 @@ abstract mixin class $ConnectionStateCopyWith<$Res>  {
   factory $ConnectionStateCopyWith(ConnectionState value, $Res Function(ConnectionState) _then) = _$ConnectionStateCopyWithImpl;
 @useResult
 $Res call({
- BluetoothDevice? device, BluetoothCharacteristic? notifyCharacteristic, BluetoothCharacteristic? writeCharacteristic, String status, bool isScanning, bool isConnecting, bool bluetoothReady, List<DiscoveredDevice> discoveredDevices
+ BluetoothDevice? device, BluetoothCharacteristic? notifyCharacteristic, BluetoothCharacteristic? writeCharacteristic, String status, bool isScanning, bool isConnecting, bool bluetoothReady, bool isSimulator, DeviceType deviceType
 });
 
 
@@ -1389,7 +615,7 @@ class _$ConnectionStateCopyWithImpl<$Res>
 
 /// Create a copy of ConnectionState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? device = freezed,Object? notifyCharacteristic = freezed,Object? writeCharacteristic = freezed,Object? status = null,Object? isScanning = null,Object? isConnecting = null,Object? bluetoothReady = null,Object? discoveredDevices = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? device = freezed,Object? notifyCharacteristic = freezed,Object? writeCharacteristic = freezed,Object? status = null,Object? isScanning = null,Object? isConnecting = null,Object? bluetoothReady = null,Object? isSimulator = null,Object? deviceType = null,}) {
   return _then(_self.copyWith(
 device: freezed == device ? _self.device : device // ignore: cast_nullable_to_non_nullable
 as BluetoothDevice?,notifyCharacteristic: freezed == notifyCharacteristic ? _self.notifyCharacteristic : notifyCharacteristic // ignore: cast_nullable_to_non_nullable
@@ -1398,8 +624,9 @@ as BluetoothCharacteristic?,status: null == status ? _self.status : status // ig
 as String,isScanning: null == isScanning ? _self.isScanning : isScanning // ignore: cast_nullable_to_non_nullable
 as bool,isConnecting: null == isConnecting ? _self.isConnecting : isConnecting // ignore: cast_nullable_to_non_nullable
 as bool,bluetoothReady: null == bluetoothReady ? _self.bluetoothReady : bluetoothReady // ignore: cast_nullable_to_non_nullable
-as bool,discoveredDevices: null == discoveredDevices ? _self.discoveredDevices : discoveredDevices // ignore: cast_nullable_to_non_nullable
-as List<DiscoveredDevice>,
+as bool,isSimulator: null == isSimulator ? _self.isSimulator : isSimulator // ignore: cast_nullable_to_non_nullable
+as bool,deviceType: null == deviceType ? _self.deviceType : deviceType // ignore: cast_nullable_to_non_nullable
+as DeviceType,
   ));
 }
 
@@ -1481,10 +708,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( BluetoothDevice? device,  BluetoothCharacteristic? notifyCharacteristic,  BluetoothCharacteristic? writeCharacteristic,  String status,  bool isScanning,  bool isConnecting,  bool bluetoothReady,  List<DiscoveredDevice> discoveredDevices)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( BluetoothDevice? device,  BluetoothCharacteristic? notifyCharacteristic,  BluetoothCharacteristic? writeCharacteristic,  String status,  bool isScanning,  bool isConnecting,  bool bluetoothReady,  bool isSimulator,  DeviceType deviceType)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _ConnectionState() when $default != null:
-return $default(_that.device,_that.notifyCharacteristic,_that.writeCharacteristic,_that.status,_that.isScanning,_that.isConnecting,_that.bluetoothReady,_that.discoveredDevices);case _:
+return $default(_that.device,_that.notifyCharacteristic,_that.writeCharacteristic,_that.status,_that.isScanning,_that.isConnecting,_that.bluetoothReady,_that.isSimulator,_that.deviceType);case _:
   return orElse();
 
 }
@@ -1502,10 +729,10 @@ return $default(_that.device,_that.notifyCharacteristic,_that.writeCharacteristi
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( BluetoothDevice? device,  BluetoothCharacteristic? notifyCharacteristic,  BluetoothCharacteristic? writeCharacteristic,  String status,  bool isScanning,  bool isConnecting,  bool bluetoothReady,  List<DiscoveredDevice> discoveredDevices)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( BluetoothDevice? device,  BluetoothCharacteristic? notifyCharacteristic,  BluetoothCharacteristic? writeCharacteristic,  String status,  bool isScanning,  bool isConnecting,  bool bluetoothReady,  bool isSimulator,  DeviceType deviceType)  $default,) {final _that = this;
 switch (_that) {
 case _ConnectionState():
-return $default(_that.device,_that.notifyCharacteristic,_that.writeCharacteristic,_that.status,_that.isScanning,_that.isConnecting,_that.bluetoothReady,_that.discoveredDevices);}
+return $default(_that.device,_that.notifyCharacteristic,_that.writeCharacteristic,_that.status,_that.isScanning,_that.isConnecting,_that.bluetoothReady,_that.isSimulator,_that.deviceType);}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -1519,10 +746,10 @@ return $default(_that.device,_that.notifyCharacteristic,_that.writeCharacteristi
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( BluetoothDevice? device,  BluetoothCharacteristic? notifyCharacteristic,  BluetoothCharacteristic? writeCharacteristic,  String status,  bool isScanning,  bool isConnecting,  bool bluetoothReady,  List<DiscoveredDevice> discoveredDevices)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( BluetoothDevice? device,  BluetoothCharacteristic? notifyCharacteristic,  BluetoothCharacteristic? writeCharacteristic,  String status,  bool isScanning,  bool isConnecting,  bool bluetoothReady,  bool isSimulator,  DeviceType deviceType)?  $default,) {final _that = this;
 switch (_that) {
 case _ConnectionState() when $default != null:
-return $default(_that.device,_that.notifyCharacteristic,_that.writeCharacteristic,_that.status,_that.isScanning,_that.isConnecting,_that.bluetoothReady,_that.discoveredDevices);case _:
+return $default(_that.device,_that.notifyCharacteristic,_that.writeCharacteristic,_that.status,_that.isScanning,_that.isConnecting,_that.bluetoothReady,_that.isSimulator,_that.deviceType);case _:
   return null;
 
 }
@@ -1533,8 +760,8 @@ return $default(_that.device,_that.notifyCharacteristic,_that.writeCharacteristi
 /// @nodoc
 
 
-class _ConnectionState implements ConnectionState {
-  const _ConnectionState({this.device, this.notifyCharacteristic, this.writeCharacteristic, this.status = 'Initializing Bluetooth...', this.isScanning = false, this.isConnecting = false, this.bluetoothReady = false, final  List<DiscoveredDevice> discoveredDevices = const []}): _discoveredDevices = discoveredDevices;
+class _ConnectionState extends ConnectionState {
+  const _ConnectionState({this.device, this.notifyCharacteristic, this.writeCharacteristic, this.status = 'Scanning...', this.isScanning = false, this.isConnecting = false, this.bluetoothReady = false, this.isSimulator = false, this.deviceType = DeviceType.progressor}): super._();
   
 
 @override final  BluetoothDevice? device;
@@ -1544,13 +771,8 @@ class _ConnectionState implements ConnectionState {
 @override@JsonKey() final  bool isScanning;
 @override@JsonKey() final  bool isConnecting;
 @override@JsonKey() final  bool bluetoothReady;
- final  List<DiscoveredDevice> _discoveredDevices;
-@override@JsonKey() List<DiscoveredDevice> get discoveredDevices {
-  if (_discoveredDevices is EqualUnmodifiableListView) return _discoveredDevices;
-  // ignore: implicit_dynamic_type
-  return EqualUnmodifiableListView(_discoveredDevices);
-}
-
+@override@JsonKey() final  bool isSimulator;
+@override@JsonKey() final  DeviceType deviceType;
 
 /// Create a copy of ConnectionState
 /// with the given fields replaced by the non-null parameter values.
@@ -1562,16 +784,16 @@ _$ConnectionStateCopyWith<_ConnectionState> get copyWith => __$ConnectionStateCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConnectionState&&(identical(other.device, device) || other.device == device)&&(identical(other.notifyCharacteristic, notifyCharacteristic) || other.notifyCharacteristic == notifyCharacteristic)&&(identical(other.writeCharacteristic, writeCharacteristic) || other.writeCharacteristic == writeCharacteristic)&&(identical(other.status, status) || other.status == status)&&(identical(other.isScanning, isScanning) || other.isScanning == isScanning)&&(identical(other.isConnecting, isConnecting) || other.isConnecting == isConnecting)&&(identical(other.bluetoothReady, bluetoothReady) || other.bluetoothReady == bluetoothReady)&&const DeepCollectionEquality().equals(other._discoveredDevices, _discoveredDevices));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConnectionState&&(identical(other.device, device) || other.device == device)&&(identical(other.notifyCharacteristic, notifyCharacteristic) || other.notifyCharacteristic == notifyCharacteristic)&&(identical(other.writeCharacteristic, writeCharacteristic) || other.writeCharacteristic == writeCharacteristic)&&(identical(other.status, status) || other.status == status)&&(identical(other.isScanning, isScanning) || other.isScanning == isScanning)&&(identical(other.isConnecting, isConnecting) || other.isConnecting == isConnecting)&&(identical(other.bluetoothReady, bluetoothReady) || other.bluetoothReady == bluetoothReady)&&(identical(other.isSimulator, isSimulator) || other.isSimulator == isSimulator)&&(identical(other.deviceType, deviceType) || other.deviceType == deviceType));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,device,notifyCharacteristic,writeCharacteristic,status,isScanning,isConnecting,bluetoothReady,const DeepCollectionEquality().hash(_discoveredDevices));
+int get hashCode => Object.hash(runtimeType,device,notifyCharacteristic,writeCharacteristic,status,isScanning,isConnecting,bluetoothReady,isSimulator,deviceType);
 
 @override
 String toString() {
-  return 'ConnectionState(device: $device, notifyCharacteristic: $notifyCharacteristic, writeCharacteristic: $writeCharacteristic, status: $status, isScanning: $isScanning, isConnecting: $isConnecting, bluetoothReady: $bluetoothReady, discoveredDevices: $discoveredDevices)';
+  return 'ConnectionState(device: $device, notifyCharacteristic: $notifyCharacteristic, writeCharacteristic: $writeCharacteristic, status: $status, isScanning: $isScanning, isConnecting: $isConnecting, bluetoothReady: $bluetoothReady, isSimulator: $isSimulator, deviceType: $deviceType)';
 }
 
 
@@ -1582,7 +804,7 @@ abstract mixin class _$ConnectionStateCopyWith<$Res> implements $ConnectionState
   factory _$ConnectionStateCopyWith(_ConnectionState value, $Res Function(_ConnectionState) _then) = __$ConnectionStateCopyWithImpl;
 @override @useResult
 $Res call({
- BluetoothDevice? device, BluetoothCharacteristic? notifyCharacteristic, BluetoothCharacteristic? writeCharacteristic, String status, bool isScanning, bool isConnecting, bool bluetoothReady, List<DiscoveredDevice> discoveredDevices
+ BluetoothDevice? device, BluetoothCharacteristic? notifyCharacteristic, BluetoothCharacteristic? writeCharacteristic, String status, bool isScanning, bool isConnecting, bool bluetoothReady, bool isSimulator, DeviceType deviceType
 });
 
 
@@ -1599,7 +821,7 @@ class __$ConnectionStateCopyWithImpl<$Res>
 
 /// Create a copy of ConnectionState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? device = freezed,Object? notifyCharacteristic = freezed,Object? writeCharacteristic = freezed,Object? status = null,Object? isScanning = null,Object? isConnecting = null,Object? bluetoothReady = null,Object? discoveredDevices = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? device = freezed,Object? notifyCharacteristic = freezed,Object? writeCharacteristic = freezed,Object? status = null,Object? isScanning = null,Object? isConnecting = null,Object? bluetoothReady = null,Object? isSimulator = null,Object? deviceType = null,}) {
   return _then(_ConnectionState(
 device: freezed == device ? _self.device : device // ignore: cast_nullable_to_non_nullable
 as BluetoothDevice?,notifyCharacteristic: freezed == notifyCharacteristic ? _self.notifyCharacteristic : notifyCharacteristic // ignore: cast_nullable_to_non_nullable
@@ -1608,8 +830,9 @@ as BluetoothCharacteristic?,status: null == status ? _self.status : status // ig
 as String,isScanning: null == isScanning ? _self.isScanning : isScanning // ignore: cast_nullable_to_non_nullable
 as bool,isConnecting: null == isConnecting ? _self.isConnecting : isConnecting // ignore: cast_nullable_to_non_nullable
 as bool,bluetoothReady: null == bluetoothReady ? _self.bluetoothReady : bluetoothReady // ignore: cast_nullable_to_non_nullable
-as bool,discoveredDevices: null == discoveredDevices ? _self._discoveredDevices : discoveredDevices // ignore: cast_nullable_to_non_nullable
-as List<DiscoveredDevice>,
+as bool,isSimulator: null == isSimulator ? _self.isSimulator : isSimulator // ignore: cast_nullable_to_non_nullable
+as bool,deviceType: null == deviceType ? _self.deviceType : deviceType // ignore: cast_nullable_to_non_nullable
+as DeviceType,
   ));
 }
 
@@ -1619,7 +842,7 @@ as List<DiscoveredDevice>,
 /// @nodoc
 mixin _$ProgressorState {
 
- ConnectionState get connection; DeviceInfo get deviceInfo; MeasurementState get measurement; PerformanceMetrics get performance; String? get errorMessage;
+ ConnectionState get connection; DeviceInfo get deviceInfo; MeasurementState get measurement; PerformanceMetrics get performance; List<DiscoveredDevice> get discoveredDevices; String? get errorMessage;
 /// Create a copy of ProgressorState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -1630,16 +853,16 @@ $ProgressorStateCopyWith<ProgressorState> get copyWith => _$ProgressorStateCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProgressorState&&(identical(other.connection, connection) || other.connection == connection)&&(identical(other.deviceInfo, deviceInfo) || other.deviceInfo == deviceInfo)&&(identical(other.measurement, measurement) || other.measurement == measurement)&&(identical(other.performance, performance) || other.performance == performance)&&(identical(other.errorMessage, errorMessage) || other.errorMessage == errorMessage));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProgressorState&&(identical(other.connection, connection) || other.connection == connection)&&(identical(other.deviceInfo, deviceInfo) || other.deviceInfo == deviceInfo)&&(identical(other.measurement, measurement) || other.measurement == measurement)&&(identical(other.performance, performance) || other.performance == performance)&&const DeepCollectionEquality().equals(other.discoveredDevices, discoveredDevices)&&(identical(other.errorMessage, errorMessage) || other.errorMessage == errorMessage));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,connection,deviceInfo,measurement,performance,errorMessage);
+int get hashCode => Object.hash(runtimeType,connection,deviceInfo,measurement,performance,const DeepCollectionEquality().hash(discoveredDevices),errorMessage);
 
 @override
 String toString() {
-  return 'ProgressorState(connection: $connection, deviceInfo: $deviceInfo, measurement: $measurement, performance: $performance, errorMessage: $errorMessage)';
+  return 'ProgressorState(connection: $connection, deviceInfo: $deviceInfo, measurement: $measurement, performance: $performance, discoveredDevices: $discoveredDevices, errorMessage: $errorMessage)';
 }
 
 
@@ -1650,7 +873,7 @@ abstract mixin class $ProgressorStateCopyWith<$Res>  {
   factory $ProgressorStateCopyWith(ProgressorState value, $Res Function(ProgressorState) _then) = _$ProgressorStateCopyWithImpl;
 @useResult
 $Res call({
- ConnectionState connection, DeviceInfo deviceInfo, MeasurementState measurement, PerformanceMetrics performance, String? errorMessage
+ ConnectionState connection, DeviceInfo deviceInfo, MeasurementState measurement, PerformanceMetrics performance, List<DiscoveredDevice> discoveredDevices, String? errorMessage
 });
 
 
@@ -1667,13 +890,14 @@ class _$ProgressorStateCopyWithImpl<$Res>
 
 /// Create a copy of ProgressorState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? connection = null,Object? deviceInfo = null,Object? measurement = null,Object? performance = null,Object? errorMessage = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? connection = null,Object? deviceInfo = null,Object? measurement = null,Object? performance = null,Object? discoveredDevices = null,Object? errorMessage = freezed,}) {
   return _then(_self.copyWith(
 connection: null == connection ? _self.connection : connection // ignore: cast_nullable_to_non_nullable
 as ConnectionState,deviceInfo: null == deviceInfo ? _self.deviceInfo : deviceInfo // ignore: cast_nullable_to_non_nullable
 as DeviceInfo,measurement: null == measurement ? _self.measurement : measurement // ignore: cast_nullable_to_non_nullable
 as MeasurementState,performance: null == performance ? _self.performance : performance // ignore: cast_nullable_to_non_nullable
-as PerformanceMetrics,errorMessage: freezed == errorMessage ? _self.errorMessage : errorMessage // ignore: cast_nullable_to_non_nullable
+as PerformanceMetrics,discoveredDevices: null == discoveredDevices ? _self.discoveredDevices : discoveredDevices // ignore: cast_nullable_to_non_nullable
+as List<DiscoveredDevice>,errorMessage: freezed == errorMessage ? _self.errorMessage : errorMessage // ignore: cast_nullable_to_non_nullable
 as String?,
   ));
 }
@@ -1792,10 +1016,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( ConnectionState connection,  DeviceInfo deviceInfo,  MeasurementState measurement,  PerformanceMetrics performance,  String? errorMessage)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( ConnectionState connection,  DeviceInfo deviceInfo,  MeasurementState measurement,  PerformanceMetrics performance,  List<DiscoveredDevice> discoveredDevices,  String? errorMessage)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _ProgressorState() when $default != null:
-return $default(_that.connection,_that.deviceInfo,_that.measurement,_that.performance,_that.errorMessage);case _:
+return $default(_that.connection,_that.deviceInfo,_that.measurement,_that.performance,_that.discoveredDevices,_that.errorMessage);case _:
   return orElse();
 
 }
@@ -1813,10 +1037,10 @@ return $default(_that.connection,_that.deviceInfo,_that.measurement,_that.perfor
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( ConnectionState connection,  DeviceInfo deviceInfo,  MeasurementState measurement,  PerformanceMetrics performance,  String? errorMessage)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( ConnectionState connection,  DeviceInfo deviceInfo,  MeasurementState measurement,  PerformanceMetrics performance,  List<DiscoveredDevice> discoveredDevices,  String? errorMessage)  $default,) {final _that = this;
 switch (_that) {
 case _ProgressorState():
-return $default(_that.connection,_that.deviceInfo,_that.measurement,_that.performance,_that.errorMessage);}
+return $default(_that.connection,_that.deviceInfo,_that.measurement,_that.performance,_that.discoveredDevices,_that.errorMessage);}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -1830,10 +1054,10 @@ return $default(_that.connection,_that.deviceInfo,_that.measurement,_that.perfor
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( ConnectionState connection,  DeviceInfo deviceInfo,  MeasurementState measurement,  PerformanceMetrics performance,  String? errorMessage)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( ConnectionState connection,  DeviceInfo deviceInfo,  MeasurementState measurement,  PerformanceMetrics performance,  List<DiscoveredDevice> discoveredDevices,  String? errorMessage)?  $default,) {final _that = this;
 switch (_that) {
 case _ProgressorState() when $default != null:
-return $default(_that.connection,_that.deviceInfo,_that.measurement,_that.performance,_that.errorMessage);case _:
+return $default(_that.connection,_that.deviceInfo,_that.measurement,_that.performance,_that.discoveredDevices,_that.errorMessage);case _:
   return null;
 
 }
@@ -1845,13 +1069,20 @@ return $default(_that.connection,_that.deviceInfo,_that.measurement,_that.perfor
 
 
 class _ProgressorState implements ProgressorState {
-  const _ProgressorState({this.connection = const ConnectionState(), this.deviceInfo = const DeviceInfo(), this.measurement = const MeasurementState(), this.performance = const PerformanceMetrics(), this.errorMessage});
+  const _ProgressorState({this.connection = const ConnectionState(), this.deviceInfo = const DeviceInfo(), this.measurement = const MeasurementState(), this.performance = const PerformanceMetrics(), final  List<DiscoveredDevice> discoveredDevices = const [], this.errorMessage}): _discoveredDevices = discoveredDevices;
   
 
 @override@JsonKey() final  ConnectionState connection;
 @override@JsonKey() final  DeviceInfo deviceInfo;
 @override@JsonKey() final  MeasurementState measurement;
 @override@JsonKey() final  PerformanceMetrics performance;
+ final  List<DiscoveredDevice> _discoveredDevices;
+@override@JsonKey() List<DiscoveredDevice> get discoveredDevices {
+  if (_discoveredDevices is EqualUnmodifiableListView) return _discoveredDevices;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_discoveredDevices);
+}
+
 @override final  String? errorMessage;
 
 /// Create a copy of ProgressorState
@@ -1864,16 +1095,16 @@ _$ProgressorStateCopyWith<_ProgressorState> get copyWith => __$ProgressorStateCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProgressorState&&(identical(other.connection, connection) || other.connection == connection)&&(identical(other.deviceInfo, deviceInfo) || other.deviceInfo == deviceInfo)&&(identical(other.measurement, measurement) || other.measurement == measurement)&&(identical(other.performance, performance) || other.performance == performance)&&(identical(other.errorMessage, errorMessage) || other.errorMessage == errorMessage));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProgressorState&&(identical(other.connection, connection) || other.connection == connection)&&(identical(other.deviceInfo, deviceInfo) || other.deviceInfo == deviceInfo)&&(identical(other.measurement, measurement) || other.measurement == measurement)&&(identical(other.performance, performance) || other.performance == performance)&&const DeepCollectionEquality().equals(other._discoveredDevices, _discoveredDevices)&&(identical(other.errorMessage, errorMessage) || other.errorMessage == errorMessage));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,connection,deviceInfo,measurement,performance,errorMessage);
+int get hashCode => Object.hash(runtimeType,connection,deviceInfo,measurement,performance,const DeepCollectionEquality().hash(_discoveredDevices),errorMessage);
 
 @override
 String toString() {
-  return 'ProgressorState(connection: $connection, deviceInfo: $deviceInfo, measurement: $measurement, performance: $performance, errorMessage: $errorMessage)';
+  return 'ProgressorState(connection: $connection, deviceInfo: $deviceInfo, measurement: $measurement, performance: $performance, discoveredDevices: $discoveredDevices, errorMessage: $errorMessage)';
 }
 
 
@@ -1884,7 +1115,7 @@ abstract mixin class _$ProgressorStateCopyWith<$Res> implements $ProgressorState
   factory _$ProgressorStateCopyWith(_ProgressorState value, $Res Function(_ProgressorState) _then) = __$ProgressorStateCopyWithImpl;
 @override @useResult
 $Res call({
- ConnectionState connection, DeviceInfo deviceInfo, MeasurementState measurement, PerformanceMetrics performance, String? errorMessage
+ ConnectionState connection, DeviceInfo deviceInfo, MeasurementState measurement, PerformanceMetrics performance, List<DiscoveredDevice> discoveredDevices, String? errorMessage
 });
 
 
@@ -1901,13 +1132,14 @@ class __$ProgressorStateCopyWithImpl<$Res>
 
 /// Create a copy of ProgressorState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? connection = null,Object? deviceInfo = null,Object? measurement = null,Object? performance = null,Object? errorMessage = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? connection = null,Object? deviceInfo = null,Object? measurement = null,Object? performance = null,Object? discoveredDevices = null,Object? errorMessage = freezed,}) {
   return _then(_ProgressorState(
 connection: null == connection ? _self.connection : connection // ignore: cast_nullable_to_non_nullable
 as ConnectionState,deviceInfo: null == deviceInfo ? _self.deviceInfo : deviceInfo // ignore: cast_nullable_to_non_nullable
 as DeviceInfo,measurement: null == measurement ? _self.measurement : measurement // ignore: cast_nullable_to_non_nullable
 as MeasurementState,performance: null == performance ? _self.performance : performance // ignore: cast_nullable_to_non_nullable
-as PerformanceMetrics,errorMessage: freezed == errorMessage ? _self.errorMessage : errorMessage // ignore: cast_nullable_to_non_nullable
+as PerformanceMetrics,discoveredDevices: null == discoveredDevices ? _self._discoveredDevices : discoveredDevices // ignore: cast_nullable_to_non_nullable
+as List<DiscoveredDevice>,errorMessage: freezed == errorMessage ? _self.errorMessage : errorMessage // ignore: cast_nullable_to_non_nullable
 as String?,
   ));
 }

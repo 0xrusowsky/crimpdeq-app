@@ -2,28 +2,26 @@ import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter_blue_plus/flutter_blue_plus.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
+import 'package:crimpdeq_protocol/crimpdeq_protocol.dart';
+export 'package:crimpdeq_protocol/crimpdeq_protocol.dart'
+    show WeightMeasurement, DeviceInfo;
+
 part 'progressor_models.freezed.dart';
 
-@freezed
-sealed class WeightMeasurement with _$WeightMeasurement {
-  const WeightMeasurement._();
+enum DeviceType { progressor, craneScale, simulator }
 
-  const factory WeightMeasurement({
-    required double weight,
-    required int timestampUs,
-    required DateTime receivedAt,
-  }) = _WeightMeasurement;
+class DiscoveredDevice {
+  const DiscoveredDevice({
+    required this.name,
+    required this.id,
+    required this.type,
+    required this.rssi,
+  });
 
-  double get timestampSec => timestampUs / 1000000.0;
-}
-
-@freezed
-sealed class DeviceInfo with _$DeviceInfo {
-  const factory DeviceInfo({
-    @Default('') String firmwareVersion,
-    @Default('') String batteryVoltage,
-    @Default(0.0) double tareValue,
-  }) = _DeviceInfo;
+  final String name;
+  final String id;
+  final DeviceType type;
+  final int rssi;
 }
 
 @freezed
@@ -52,27 +50,25 @@ sealed class MeasurementState with _$MeasurementState {
 }
 
 @freezed
-sealed class DiscoveredDevice with _$DiscoveredDevice {
-  const factory DiscoveredDevice({
-    required String id,
-    required String name,
-    required int rssi,
-    required BluetoothDevice device,
-  }) = _DiscoveredDevice;
-}
-
-@freezed
 sealed class ConnectionState with _$ConnectionState {
+  const ConnectionState._();
+
   const factory ConnectionState({
     BluetoothDevice? device,
     BluetoothCharacteristic? notifyCharacteristic,
     BluetoothCharacteristic? writeCharacteristic,
-    @Default('Initializing Bluetooth...') String status,
+    @Default('Scanning...') String status,
     @Default(false) bool isScanning,
     @Default(false) bool isConnecting,
     @Default(false) bool bluetoothReady,
-    @Default([]) List<DiscoveredDevice> discoveredDevices,
+    @Default(false) bool isSimulator,
+    @Default(DeviceType.progressor) DeviceType deviceType,
   }) = _ConnectionState;
+
+  bool get isConnected => device != null || isSimulator || isCraneScale;
+  bool get isCraneScale => deviceType == DeviceType.craneScale;
+  bool get supportsTare => true; // all device types support tare
+  bool get supportsCalibration => deviceType == DeviceType.progressor;
 }
 
 @freezed
@@ -82,6 +78,7 @@ sealed class ProgressorState with _$ProgressorState {
     @Default(DeviceInfo()) DeviceInfo deviceInfo,
     @Default(MeasurementState()) MeasurementState measurement,
     @Default(PerformanceMetrics()) PerformanceMetrics performance,
+    @Default([]) List<DiscoveredDevice> discoveredDevices,
     String? errorMessage,
   }) = _ProgressorState;
 }
